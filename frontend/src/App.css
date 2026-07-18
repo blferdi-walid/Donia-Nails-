@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: Poppins;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+button, a {
+  cursor: pointer;
+}
+
+/* Vertical Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px; /* Added for horizontal scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9; /* gray-100 */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1; /* gray-300 */
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8; /* gray-400 */
+}
+
+/* Horizontal Scrollbar Specific Styling */
+::-webkit-scrollbar:horizontal {
+  height: 6px;
+}
+
+/* Firefox Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f1f5f9; /* thumb and track color */
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
