@@ -1,4 +1,4 @@
-# Doctor App
+# Donia Nails App
 
 A clinic/appointment management system with separate admin and patient (user) portals. Built as a MERN-stack app: an Express + MongoDB API backend and a React (Vite) frontend.
 
